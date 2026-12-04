@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Maestra: Derecho Civil y Contratos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-mode">
+
+    <div class="progress-container">
+        <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <button id="theme-toggle" class="theme-toggle" title="Cambiar Tema">
+        <i class="fas fa-moon"></i>
+    </button>
+    <button id="open-sidebar" class="open-btn"><i class="fas fa-bars"></i> Menú</button>
+
+    <nav id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h2><i class="fas fa-balance-scale"></i> Derecho Civil</h2>
+            <button id="close-sidebar" class="close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#conceptos" class="nav-item active"><i class="fas fa-book"></i> 1. Conceptos Base</a></li>
+            <li><a href="#atributos" class="nav-item"><i class="fas fa-id-card"></i> 2. Atributos Persona</a></li>
+            <li><a href="#capacidad" class="nav-item"><i class="fas fa-user-shield"></i> 3. Capacidad y Tutela</a></li>
+            <li><a href="#estado-civil" class="nav-item"><i class="fas fa-users"></i> 4. Estado Civil</a></li>
+            <li><a href="#migracion" class="nav-item"><i class="fas fa-plane"></i> 5. Nacionalidad y Migración</a></li>
+            <li><a href="#obligaciones" class="nav-item"><i class="fas fa-handshake"></i> 6. Obligaciones y Contratos</a></li>
+            <li><a href="#elementos" class="nav-item"><i class="fas fa-puzzle-piece"></i> 7. Elementos del Contrato</a></li>
+            <li><a href="#vicios" class="nav-item"><i class="fas fa-exclamation-triangle"></i> 8. Vicios y Licitud</a></li>
+            <li><a href="#nulidad" class="nav-item"><i class="fas fa-ban"></i> 9. Nulidad e Inexistencia</a></li>
+            <li><a href="#quiz" class="nav-item"><i class="fas fa-gamepad"></i> 10. Quiz Maestro</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        
+        <!-- SECCIÓN 1: CONCEPTOS -->
+        <section id="conceptos" class="content-section active-section">
+            <div class="header-section">
+                <h1>1. Conceptos Fundamentales</h1>
+                <p>La base del Derecho Civil: Acto, Hecho y la Voluntad.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=acto+juridico+y+hecho+juridico+diferencias+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=acto%20juridico%20y%20hecho%20juridico%20derecho" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-gavel"></i> Definiciones Formales</h3>
+                <p><strong>Acto Jurídico:</strong> Manifestación de la voluntad humana, consciente y libre, destinada a crear, modificar, extinguir derechos y obligaciones. (Intención).</p>
+                <p><strong>Hecho Jurídico:</strong> Acontecimiento natural o humano que genera consecuencias legales <strong>sin que exista la voluntad</strong>. (El suceso).</p>
+            </div>
+
+            <div class="grid-cards">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3>Ejemplo: Acto Jurídico</h3>
+                            <i class="fas fa-file-contract fa-2x"></i>
+                            <p>Clic para ver el caso</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Firmar un contrato de compraventa de un auto. Hay voluntad, intención y se generan obligaciones (pagar, entregar).</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3>Ejemplo: Hecho Jurídico</h3>
+                            <i class="fas fa-cloud-showers-heavy fa-2x"></i>
+                            <p>Clic para ver el caso</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Un terremoto que destruye una casa. No hay voluntad humana, pero genera consecuencias legales (seguros, pérdida de propiedad).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="subtitle">Claves para el Examen</h2>
+            <div class="accordion-container">
+                <button class="accordion">Diferencia entre Intención y Suceso <i class="fas fa-chevron-down"></i></button>
+                <div class="panel">
+                    <p>Si hay <strong>intención</strong> de producir consecuencias jurídicas, es un Acto. Si solo <strong>sucede</strong> y la ley le atribuye efectos, es un Hecho. El Acto requiere capacidad; el Hecho no.</p>
+                </div>
+                <button class="accordion">¿Qué pasa si falta la voluntad en un Acto? <i class="fas fa-chevron-down"></i></button>
+                <div class="panel">
+                    <p>Si falta la voluntad (ej. firma bajo hipnosis o fuerza física absoluta), el acto es <strong>inexistente</strong> o nulo de pleno derecho, porque el consentimiento es un elemento esencial.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: ATRIBUTOS -->
+        <section id="atributos" class="content-section">
+            <div class="header-section">
+                <h1>2. Atributos de la Persona</h1>
+                <p>Características jurídicas que identifican y regulan la participación en la vida jurídica.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=atributos+de+la+persona+derecho+civil+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=atributos%20de%20la%20persona%20derecho%20civil" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="grid-cards">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Nombre</h3><i class="fas fa-signature fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Definición:</strong> Conjunto de vocablos que legalmente individualizan a una persona.<br><strong>Doble función:</strong> Identidad y Filiación.<br><strong>Acreditación:</strong> Acta de Nacimiento.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Domicilio</h3><i class="fas fa-home fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Legal:</strong> Fijado por ley.<br><strong>Convencional:</strong> Designado para obligaciones específicas.<br><strong>Voluntario:</strong> Residencia habitual (6 meses).</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Patrimonio</h3><i class="fas fa-coins fa-2x"></i></div>
+                        <div class="flip-card-back"><p>Conjunto de bienes, obligaciones y derechos. <br><strong>Pilares:</strong> Universalidad, Necesariedad (aplica aunque solo haya deudas), Unicidad e Inalienabilidad.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Nacionalidad</h3><i class="fas fa-globe-americas fa-2x"></i></div>
+                        <div class="flip-card-back"><p>Vínculo jurídico-político. Por nacimiento o naturalización (5 años, idioma, antecedentes).</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-map-marker-alt"></i> El Domicilio y su Impacto</h3>
+                <p><strong>Procesal:</strong> Define qué juez es competente y dónde se hacen las notificaciones válidas.</p>
+                <p><strong>Sustantivo:</strong> Establece el lugar de pago de obligaciones y rige las sucesiones y tributos.</p>
+                <p><em>Diferencia clave:</em> La <strong>Residencia</strong> es la estancia física momentánea; el Domicilio es jurídico y permanente.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: CAPACIDAD -->
+        <section id="capacidad" class="content-section">
+            <div class="header-section">
+                <h1>3. Capacidad y Tutela</h1>
+                <p>¿Quién puede ejercer derechos por sí mismo?</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=capacidad+de+goce+y+ejercicio+derecho+civil+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=capacidad%20de%20goce%20y%20ejercicio%20derecho" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="grid-cards">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Capacidad de Goce</h3><i class="fas fa-baby fa-2x"></i></div>
+                        <div class="flip-card-back"><p>Derechos que tienes simplemente por nacer. Aplica hasta los 18 años. Ej: Derecho a la vida, a la salud, a heredar.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Capacidad de Ejercicio</h3><i class="fas fa-user-check fa-2x"></i></div>
+                        <div class="flip-card-back"><p>Facultad legal para hacer valer y ejercer derechos por sí mismo. Se adquiere a los 18 años (o por emancipación).</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box alert-box">
+                <h3><i class="fas fa-user-shield"></i> La Tutela y el Tutor</h3>
+                <p>El Tutor actúa en representación legal de la persona cuando esta no tiene capacidad de obrar (minoría de edad o pérdida de patria potestad).</p>
+                <p><strong>Diferencia con el Curador:</strong> El tutor representa a menores; el curador complementa la capacidad de mayores de edad con discapacidad o declarados incapaces.</p>
+            </div>
+
+            <h2 class="subtitle">Claves para el Examen</h2>
+            <div class="accordion-container">
+                <button class="accordion">¿Un menor de 17 años puede firmar un contrato? <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>No por sí mismo. Tiene capacidad de goce, pero le falta la de ejercicio. El contrato lo debe firmar su representante legal (tutor o padre). Si lo firma solo, el contrato es <strong>anulable</strong> (nulidad relativa).</p></div>
+                <button class="accordion">¿Qué pasa si un mayor de edad es declarado incapaz? <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Pierde la capacidad de ejercicio. Se le nombra un tutor (si es menor) o un curador (si es mayor) para que lo represente o asista en actos jurídicos.</p></div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: ESTADO CIVIL -->
+        <section id="estado-civil" class="content-section">
+            <div class="header-section">
+                <h1>4. Estado Civil y Concubinato</h1>
+                <p>La posición permanente del individuo en la sociedad.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=estado+civil+y+concubinato+derecho+civil+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=estado%20civil%20y%20concubinato%20derecho" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-ring"></i> Definición y Características</h3>
+                <p>Es la posición permanente que un individuo ocupa en la sociedad respecto a sus vínculos. <strong>No es transitorio.</strong></p>
+                <ul>
+                    <li><strong>Inalienable:</strong> No se puede transmitir ni renunciar.</li>
+                    <li><strong>Imprescriptible:</strong> No se pierde por el paso del tiempo.</li>
+                    <li><strong>De orden público:</strong> No se modifica por acuerdos privados.</li>
+                    <li><strong>Inscribible:</strong> Debe constar en el Registro Civil.</li>
+                </ul>
+            </div>
+
+            <h2 class="subtitle">El Concubinato</h2>
+            <div class="accordion-container">
+                <button class="accordion">¿Qué es y cuáles son sus requisitos? <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Unión de dos personas sin matrimonio que genera derechos y obligaciones (alimentos, sucesorios). <strong>Requisitos:</strong> 2 años de convivencia constante O haber procreado un hijo en común.</p></div>
+                <button class="accordion">¿Cambia el estado civil? <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>No. Legalmente siguen siendo "solteros", pero el concubinato les otorga derechos similares a los del matrimonio en cuanto a alimentos y herencia.</p></div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: MIGRACIÓN -->
+        <section id="migracion" class="content-section">
+            <div class="header-section">
+                <h1>5. Nacionalidad y Migración</h1>
+                <p>Vínculos con el Estado y movilidad.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=nacionalidad+mexicana+y+migracion+derecho+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=nacionalidad%20mexicana%20y%20migracion" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="grid-cards">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Nacionalidad Mexicana</h3><i class="fas fa-flag fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Por nacimiento:</strong> Nacer en territorio nacional o ser hijo de mexicanos.<br><strong>Por naturalización:</strong> 5 años de residencia, dominio del español, historia, antecedentes limpios.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Apatridia</h3><i class="fas fa-user-slash fa-2x"></i></div>
+                        <div class="flip-card-back"><p>Ausencia de nacionalidad. Causas: desintegración de un Estado, cambios de frontera, falla de registro de nacimiento.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-passport"></i> Migrante, Inmigrante, Emigrante</h3>
+                <ul>
+                    <li><strong>Migrante:</strong> Persona que se traslada (FM1).</li>
+                    <li><strong>Inmigrante:</strong> Viene del extranjero a residir (FM2).</li>
+                    <li><strong>Emigrante:</strong> Sale de su país de origen (FM3).</li>
+                    <li><strong>Residencia Temporal:</strong> 6 meses a 4 años.</li>
+                    <li><strong>Residencia Permanente:</strong> Indefinida.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: OBLIGACIONES Y CONTRATOS -->
+        <section id="obligaciones" class="content-section">
+            <div class="header-section">
+                <h1>6. Obligaciones y Contratos</h1>
+                <p>El vínculo jurídico que nos obliga a dar, hacer o no hacer.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=obligaciones+y+contratos+derecho+civil+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=obligaciones%20y%20contratos%20derecho%20civil" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-link"></i> ¿Qué es una Obligación?</h3>
+                <p>Es el vínculo jurídico por virtud del cual una persona (deudor) queda sujeta frente a otra (acreedor) a realizar una prestación, que puede consistir en un <strong>dar</strong>, un <strong>hacer</strong> o un <strong>no hacer</strong>.</p>
+            </div>
+
+            <h2 class="subtitle">Clasificación de las Obligaciones</h2>
+            <div class="accordion-container">
+                <button class="accordion">Obligaciones de Dar <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Consisten en la entrega de una cosa. Ej: Entregar un auto en la compraventa.</p></div>
+                <button class="accordion">Obligaciones de Hacer <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Consisten en la realización de un acto o servicio. Ej: Un pintor que pinta una casa.</p></div>
+                <button class="accordion">Obligaciones de No Hacer <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Consisten en una abstención. Ej: Un contrato de exclusividad donde no puedo trabajar para la competencia.</p></div>
+            </div>
+
+            <h2 class="subtitle">Tipos de Contratos Comunes</h2>
+            <div class="accordion-container">
+                <button class="accordion">Compraventa <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>El vendedor se obliga a transferir la propiedad de una cosa y el comprador a pagar un precio cierto y en dinero.</p></div>
+                <button class="accordion">Arrendamiento <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>El arrendador concede el uso o goce temporal de una cosa y el arrendatario paga un precio (renta).</p></div>
+                <button class="accordion">Comodato <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Préstamo de uso gratuito. Una parte da una cosa no fungible para que la use y la devuelva.</p></div>
+                <button class="accordion">Mutuo <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Préstamo de consumo. Se presta dinero o cosa fungible, y se devuelve otro tanto de la misma especie y calidad.</p></div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 7: ELEMENTOS -->
+        <section id="elementos" class="content-section">
+            <div class="header-section">
+                <h1>7. Elementos del Contrato</h1>
+                <p>Existencia y Validez: La estructura jurídica.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=elementos+de+existencia+y+validez+del+contrato+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=elementos%20de%20existencia%20y%20validez%20del%20contrato" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <h2 class="subtitle">Elementos de Existencia (Sin ellos NO hay contrato)</h2>
+            <div class="accordion-container">
+                <button class="accordion">Consentimiento <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Manifestación de la voluntad. Debe ser libre y consciente. Si falta, el contrato es inexistente.</p></div>
+                <button class="accordion">Objeto <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>La materia (cosa o servicio). Debe ser física y jurídicamente posible (ej. no puedes vender la luna).</p></div>
+                <button class="accordion">Solemnidad <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Forma específica exigida por ley para ciertos actos (ej. escritura pública). Si falta, el acto <strong>no nace</strong> (Inexistencia).</p></div>
+            </div>
+
+            <h2 class="subtitle">Elementos de Validez (Si fallan, es ANULABLE)</h2>
+            <div class="accordion-container">
+                <button class="accordion">Capacidad Legal <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Las partes deben tener capacidad de ejercicio (mayores de edad, facultades mentales).</p></div>
+                <button class="accordion">Ausencia de Vicios <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>El consentimiento no debe estar contaminado por Error, Dolo, Mala Fe, Violencia o Lesión.</p></div>
+                <button class="accordion">Licitud del Objeto <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>No debe ir contra leyes de orden público ni buenas costumbres. Un contrato para cometer un delito es nulo.</p></div>
+                <button class="accordion">Forma <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>El vehículo de la voluntad. Si falta la forma exigida pero el contrato ya nació, es <strong>Nulidad Relativa</strong> (subsanable).</p></div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 8: VICIOS -->
+        <section id="vicios" class="content-section">
+            <div class="header-section">
+                <h1>8. Vicios del Consentimiento y Licitud</h1>
+                <p>La voluntad debe ser libre. Si está contaminada, el contrato es anulable.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=vicios+del+consentimiento+derecho+civil+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=vicios%20del%20consentimiento%20derecho%20civil" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="grid-cards">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Error</h3><i class="fas fa-question-circle fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Definición:</strong> Falsa apreciación de la realidad.<br><strong>Ejemplo:</strong> Comprar un anillo creyendo que es oro y es plástico.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Dolo</h3><i class="fas fa-mask fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Definición:</strong> Engaño para inducir al error.<br><strong>Ejemplo:</strong> Vender un auto con el motor dañado y ocultarlo.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Mala Fe</h3><i class="fas fa-eye-slash fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Definición:</strong> Disimulación del error conocido.<br><strong>Ejemplo:</strong> Saber que el billete es falso y usarlo para pagar.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Violencia</h3><i class="fas fa-fist-raised fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Definición:</strong> Coacción física o moral.<br><strong>Ejemplo:</strong> Firmar un contrato bajo amenaza de muerte.</p></div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"><h3>Lesión</h3><i class="fas fa-chart-line fa-2x"></i></div>
+                        <div class="flip-card-back"><p><strong>Definición:</strong> Explotación de la necesidad o ignorancia.<br><strong>Ejemplo:</strong> Vender agua a precio de oro en una zona de desastre.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box alert-box">
+                <h3><i class="fas fa-gavel"></i> Licitud en el Objeto, Motivo o Fin</h3>
+                <p>El marco de la legalidad. El objeto y propósito no deben contrariar leyes de orden público ni buenas costumbres.</p>
+                <p><strong>Escenario:</strong> Un contrato para cometer un ilícito puede tener consentimiento y objeto, pero carece de licitud, provocando su <strong>nulidad</strong>.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 9: NULIDAD -->
+        <section id="nulidad" class="content-section">
+            <div class="header-section">
+                <h1>9. Nulidad e Inexistencia</h1>
+                <p>Las consecuencias de los actos defectuosos.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/results?search_query=nulidad+absoluta+y+relativa+derecho+civil+en+español" target="_blank" class="btn-social btn-youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/search?q=nulidad%20absoluta%20y%20relativa%20derecho%20civil" target="_blank" class="btn-social btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+
+            <div class="accordion-container">
+                <button class="accordion">Inexistencia <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>Falta un elemento de existencia (consentimiento, objeto o solemnidad). El acto <strong>no nace</strong> a la vida jurídica. No requiere declaración judicial.</p></div>
+                <button class="accordion">Nulidad Absoluta <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>El acto nace pero viola una norma de orden público o tiene objeto ilícito. <strong>No es subsanable</strong> y puede ser declarada de oficio.</p></div>
+                <button class="accordion">Nulidad Relativa <i class="fas fa-chevron-down"></i></button>
+                <div class="panel"><p>El acto nace con un defecto (ej. falta de forma, incapacidad de una parte). <strong>Es subsanable</strong> (ratificación) y solo puede ser pedida por la parte afectada.</p></div>
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-balance-scale"></i> Comparativa Rápida</h3>
+                <ul>
+                    <li><strong>Inexistencia:</strong> No hay acto. (Ej. Matrimonio sin juez).</li>
+                    <li><strong>Nulidad Absoluta:</strong> Hay acto pero es ilícito. (Ej. Contrato de sicariato).</li>
+                    <li><strong>Nulidad Relativa:</strong> Hay acto pero con defecto subsanable. (Ej. Venta de inmueble en papel simple en vez de escritura).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 10: QUIZ -->
+        <section id="quiz" class="content-section">
+            <div class="header-section">
+                <h1>10. Quiz Maestro</h1>
+                <p>Preguntas con navegación controlada y explicaciones detalladas.</p>
+            </div>
+            
+            <div class="quiz-container" id="quiz-container">
+                <!-- Se llena con JS -->
+            </div>
+            <div class="quiz-progress">
+                <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+            </div>
+            <p class="quiz-score" id="quiz-score">Puntuación: 0 / 30</p>
+        </section>
+
+    </main>
+
+    <div id="overlay" class="overlay"></div>
+
+    <script src="app.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>
